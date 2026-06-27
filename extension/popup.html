@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 260px;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #0a0f1e;
+      color: #e2e8f0;
+      padding: 16px;
+    }
+    h1 { font-size: 1rem; color: #818cf8; margin-bottom: 4px; }
+    p { font-size: 0.78rem; color: #64748b; margin-bottom: 14px; }
+    label { font-size: 0.8rem; color: #94a3b8; display: block; margin-bottom: 4px; }
+    input {
+      width: 100%; padding: 8px 10px; border-radius: 8px;
+      border: 1px solid #1e293b; background: #0f172a;
+      color: #e2e8f0; font-size: 0.85rem; margin-bottom: 10px; outline: none;
+    }
+    button {
+      width: 100%; padding: 9px; border-radius: 8px; border: none;
+      font-size: 0.9rem; font-weight: 700; cursor: pointer; margin-bottom: 8px;
+    }
+    #start-btn { background: #6366f1; color: #fff; }
+    #stop-btn { background: #ef4444; color: #fff; display: none; }
+    #status { font-size: 0.78rem; color: #64748b; text-align: center; }
+    .active-info { background: #0f172a; border-radius: 8px; padding: 10px; margin-bottom: 10px; font-size: 0.8rem; color: #94a3b8; display: none; }
+    .sid { font-family: monospace; font-size: 0.7rem; color: #334155; word-break: break-all; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <h1>🎙 VoiceLens</h1>
+  <p>Overlay candidate insights on Zoom or Meet</p>
+
+  <div class="active-info" id="active-info">
+    Active Session
+    <div class="sid" id="active-sid"></div>
+  </div>
+
+  <label>Session ID (from dashboard)</label>
+  <input type="text" id="session-input" placeholder="Paste session ID..." />
+
+  <button id="start-btn">Inject Overlay</button>
+  <button id="stop-btn">Stop & Remove</button>
+
+  <div id="status">Open a Zoom or Meet tab first</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
