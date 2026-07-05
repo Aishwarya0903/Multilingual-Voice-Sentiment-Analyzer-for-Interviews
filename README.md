@@ -105,6 +105,4 @@ English, Spanish, French, German, Hindi, Tamil, Telugu, Portuguese, Italian, Jap
 | POST | `/session/stop` | Stop capture, return full report |
 | GET | `/session/{id}/report` | Get full session transcript + heatmap data |
 
-## License
 
-MIT
